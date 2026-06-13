@@ -1,0 +1,95 @@
+{
+  "theme": "LIGHT",
+  "archetype": "Archetype 4: Swiss & High-Contrast",
+  "emotion": "Authority, Truth, Editorial Excellence, Clarity",
+  "colors": {
+    "background": {
+      "base": "#FFFFFF",
+      "surface": "#F9FAFB",
+      "surface_hover": "#F3F4F6",
+      "border": "#E5E7EB",
+      "border_focus": "#09090B"
+    },
+    "text": {
+      "primary": "#09090B",
+      "secondary": "#52525B",
+      "muted": "#71717A",
+      "inverse": "#FFFFFF"
+    },
+    "accent": {
+      "primary": "#D90429",
+      "primary_hover": "#B00020",
+      "secondary": "#002FA7",
+      "success": "#166534",
+      "warning": "#B45309"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "headings": "'Cormorant Garamond', serif",
+      "body": "'IBM Plex Sans', sans-serif",
+      "mono": "'IBM Plex Mono', monospace"
+    },
+    "scales": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+      "h2": "text-3xl sm:text-4xl tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl tracking-tight",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed text-[#52525B]",
+      "small": "text-sm text-[#71717A]",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-[#71717A]"
+    }
+  },
+  "layout": {
+    "spacing_scale": "p-1, p-2, p-4, p-6, p-8, p-12, p-16, p-24, p-32",
+    "auth_page": {
+      "structure": "Split-screen grid (grid-cols-1 lg:grid-cols-2). Left side: Clean minimal form with generous padding (p-12 lg:p-24). Right side: Immersive hero image covering full height with a subtle black/20 overlay.",
+      "form_alignment": "Left-aligned content, stacked inputs, full-width high-contrast buttons."
+    },
+    "dashboard": {
+      "structure": "Grid Borders (Technical Look). Collapsible left-sidebar with fixed width. Main content area uses a bento grid structure (grid-cols-1 md:grid-cols-3 gap-6).",
+      "header": "Sticky top bar with solid background and 1px bottom border. Contains User Profile and prominent Credit Balance indicator.",
+      "widgets": "Cardless, rectangular structures with 1px border. No heavy drop shadows. Crisp corners (rounded-none or max rounded-sm)."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D90429] text-white hover:bg-[#B00020] rounded-none px-6 py-3 font-medium transition-colors",
+      "secondary": "bg-transparent border border-[#09090B] text-[#09090B] hover:bg-[#F3F4F6] rounded-none px-6 py-3 font-medium transition-colors",
+      "social": "w-full flex items-center justify-center gap-2 border border-[#E5E7EB] bg-white text-[#09090B] hover:bg-[#F9FAFB] rounded-none px-6 py-3 transition-colors"
+    },
+    "inputs": {
+      "default": "rounded-none border-x-0 border-t-0 border-b border-[#E5E7EB] bg-transparent px-0 py-3 focus:border-[#D90429] focus:ring-0 transition-all",
+      "labels": "text-sm font-medium text-[#09090B] mb-1 block text-left"
+    },
+    "surfaces": {
+      "card": "border border-[#E5E7EB] bg-white rounded-none p-6 md:p-8 hover:border-[#09090B] transition-colors"
+    },
+    "credit_badge": {
+      "style": "inline-flex items-center gap-2 bg-[#F9FAFB] border border-[#E5E7EB] px-3 py-1.5 text-sm font-medium text-[#09090B]"
+    }
+  },
+  "media": {
+    "image_urls": {
+      "auth_hero": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/6bb511f4-6895-420f-a42e-a8be82d763ea/images/66cc29e0deb4749fd964488371fa9fc32ed0006d164ba3dc1934064955b0a77b.png",
+        "description": "High-contrast minimalist architectural photography for the right side of the split-screen auth layout."
+      },
+      "dashboard_accent": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/6bb511f4-6895-420f-a42e-a8be82d763ea/images/7d06be0b8f4f2ec2565c746d19c84725871cf6026d0f8e6cbd99fa1269bd5958.png",
+        "description": "Abstract vintage typewriter macro photography. To be used subtly as a background banner pattern or inside a 'Welcome back' widget in the dashboard."
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install `lucide-react` and `react-icons` for scalable vector icons. Use `FcGoogle` from `react-icons/fc` for the Google Login button. Do not use image URLs for the Google logo.",
+    "The application language must be strictly Turkish. Use terms like 'Giriş Yap', 'Kayıt Ol', 'E-posta', 'Şifre', 'Kredi', 'Gösterge Paneli'.",
+    "Implement JWT-based Email/Password login and a placeholder/mock Google Social Login button.",
+    "On successful registration, initialize the user's state with 50 credits and display it prominently in the Dashboard header.",
+    "Use Shadcn UI components for complex interactive logic, but strip away their default heavy shadows and rounded corners. Force `rounded-none` or `rounded-sm` and use 1px solid borders.",
+    "Do NOT use 'Inter' for typography. Use 'Cormorant Garamond' from Google Fonts for Headings and 'IBM Plex Sans' for Body text. Add them to index.html or layout wrapper.",
+    "Apply 'Grid Borders' (Technical Look) to the dashboard: use border-collapse style layouts with sharp 1px borders dividing the screen, creating a structured, authoritative newsroom feel.",
+    "Ensure all interactive elements (inputs, buttons) have proper `data-testid` attributes (e.g., `data-testid=\"login-submit-button\"`).",
+    "The hero image on the Auth screen MUST have `object-cover` and a max overlay opacity of `bg-black/20` or a subtle gradient to ensure the high-quality image is visible."
+  ]
+}
